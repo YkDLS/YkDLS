@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diogo Lins - Full Stack Developer - Web, Android e Dados">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="0.6" stop-color="#172554"/>
+      <stop offset="1" stop-color="#3b0764"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="2" opacity="0.25">
+    <path d="M760 300 C 900 150, 1010 240, 1200 60"/>
+    <path d="M850 300 C 970 180, 1070 260, 1200 140"/>
+    <path d="M680 300 C 840 110, 960 200, 1160 0"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="80" y="128" font-size="68" font-weight="700" fill="#f8fafc">Diogo Lins</text>
+    <rect x="82" y="150" width="120" height="5" rx="2.5" fill="url(#line)"/>
+    <text x="80" y="203" font-size="34" font-weight="600" fill="#e2e8f0">Full Stack Developer</text>
+    <text x="80" y="245" font-size="24" fill="#94a3b8">Web · Android · Dados</text>
+  </g>
+</svg>
