@@ -58,6 +58,8 @@ Atualmente, estou fazendo projetos freelance.
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Banco de dados](https://img.shields.io/badge/Banco_de_dados-336791?style=flat-square)
 
 **Em estudo:** C#, .NET, Windows Forms
 
