@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diogo Lins - Full Stack Developer - Web, Android e Dados">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diogo Lins - Engenharia de Dados (em formação) - Sistemas de Informação, SQL e Python">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1120"/>
@@ -19,7 +19,7 @@
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="80" y="128" font-size="68" font-weight="700" fill="#f8fafc">Diogo Lins</text>
     <rect x="82" y="150" width="120" height="5" rx="2.5" fill="url(#line)"/>
-    <text x="80" y="203" font-size="34" font-weight="600" fill="#e2e8f0">Full Stack Developer</text>
-    <text x="80" y="245" font-size="24" fill="#94a3b8">Web · Android · Dados</text>
+    <text x="80" y="203" font-size="34" font-weight="600" fill="#e2e8f0">Engenharia de Dados</text>
+    <text x="80" y="245" font-size="24" fill="#94a3b8">Sistemas de Informação · SQL · Python</text>
   </g>
 </svg>

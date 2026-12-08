@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Diogo Lins - Full Stack Developer - Web, Android e Dados" width="100%">
+  <img src="assets/banner.svg" alt="Diogo Lins - Engenharia de Dados (em formação) - Sistemas de Informação, SQL e Python" width="100%">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 ## 👋 Sobre mim
 
-Desenvolvo projetos web, Android e de análise de dados. Nos projetos e estudos, exploro Java e orientação a objetos, Kotlin com Jetpack Compose e Python para visualização de dados. Também tenho vivência em suporte e infraestrutura de TI: Active Directory, Microsoft 365/Exchange, redes e computadores.
+Sou estudante de Sistemas de Informação na Unisanta, em formação para engenharia de dados. Desenvolvo projetos web, Android e de análise de dados. Nos projetos e estudos, exploro Java e orientação a objetos, Kotlin com Jetpack Compose e Python para visualização de dados. Também tenho vivência em suporte e infraestrutura de TI: Active Directory, Microsoft 365/Exchange, redes e computadores.
 
 Atualmente, estou fazendo projetos freelance.
 
@@ -24,7 +24,7 @@ Atualmente, estou fazendo projetos freelance.
       <h3>InstBlock · Aplicativo Android</h3>
       <p>Ajuda a manter o foco: detecta a abertura do Instagram, mostra uma tela de bloqueio e registra as tentativas. Os dados ficam no aparelho.</p>
       <p><code>Kotlin</code> <code>Jetpack Compose</code></p>
-      <p><a href="https://github.com/YkDLS/InstBlock">Código</a> · <a href="https://ykdls.github.io/InstBlock/">Site</a> · <a href="https://github.com/YkDLS/InstBlock/releases">Download</a></p>
+      <p><a href="https://github.com/YkDLS/InstBlock">Código</a> · <a href="https://instblock.vercel.app/">Site</a> · <a href="https://github.com/YkDLS/InstBlock/releases">Download</a></p>
     </td>
   </tr>
   <tr>
